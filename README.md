@@ -116,6 +116,7 @@ This project helps understand:
 ## 👨‍💻 Author
 
 Srajal Singh
+
 GitHub: https://github.com/srajalthakur
 
 ---
